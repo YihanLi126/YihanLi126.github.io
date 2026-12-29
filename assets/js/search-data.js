@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
         },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
@@ -365,6 +372,9 @@ ninja.data = [{
             },},{id: "news-joined-hybrid-robotics-group-as-a-visiting-student-in-uc-berkeley-advised-by-prof-koushil-sreenath",
           title: 'Joined Hybrid Robotics Group as a visiting student in UC Berkeley, advised by...',
           description: "",
+          section: "News",},{id: "news-joined-clear-lab-in-sustech-as-a-research-assistant-during-2024-spring-advised-by-prof-wei-zhang",
+          title: 'Joined CLEAR Lab in SUSTech as a research assistant during 2024 Spring, advised...',
+          description: "",
           section: "News",},{id: "news-joined-figueroa-robotics-lab-penn-in-university-of-pennsylvania-advised-by-prof-nadia-figueroa",
           title: 'Joined Figueroa Robotics Lab@Penn in University of Pennsylvania, advised by Prof. Nadia Figueroa....',
           description: "",
@@ -421,7 +431,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=pFWNwgsAAAAJ", "_blank");
+          window.open("https://scholar.google.com/citations?user=Uuw2BSgAAAAJ", "_blank");
         },
       },{
         id: 'social-x',
