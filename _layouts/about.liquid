@@ -64,6 +64,22 @@ layout: default
       {% include news.liquid limit=true %}
     {% endif %}
 
+    {% if site.data.media %}
+      <h2 id="media">Media</h2>
+      <div class="press-grid">
+        {% for story in site.data.media %}
+          <a class="press-card" href="{{ story.url }}" target="_blank" rel="noopener noreferrer">
+            <img src="{{ story.image | prepend: '/assets/img/' | relative_url }}" alt="" loading="lazy">
+            <span>
+              <small class="d-block text-uppercase">{{ story.outlet | escape }}</small>
+              <strong class="d-block">{{ story.title | escape }}</strong>
+              <small>Featuring {{ story.project | escape }} · {{ story.date | date: '%B %Y' }}</small>
+            </span>
+          </a>
+        {% endfor %}
+      </div>
+    {% endif %}
+
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
       <h2>
@@ -103,7 +119,7 @@ layout: default
     <!-- Professional Service -->
     <h2 style="margin-bottom: 25px;">Professional Services</h2>
     <div class="service">
-      <p><strong>Reviwer:</strong> <a href="https://2024.ieee-icra.org/" target="_blank">ICRA 2023</a>
+      <p><strong>Reviwer:</strong> <a href="https://2024.ieee-icra.org/" target="_blank">ICRA 2023</a></p>
       <p><strong>Volunteer:</strong> <a href="https://roboticsconference.org/" target="_blank">RSS 2025</a></p>
     </div>
 

@@ -1,0 +1,13 @@
+- outlet: Penn Today
+  title: Helping robotic arms solve problems using tools
+  url: https://penntoday.upenn.edu/news/penn-engineering-helping-robotic-arms-solve-problems-using-tools
+  image: penn-today-vlmgineer.jpg
+  project: VLMgineer
+  date: 2026-06-16
+
+- outlet: Penn Engineering
+  title: "AI in the Physical World: Helping Robotic Arms Solve Problems Using Tools"
+  url: https://www.engineering.upenn.edu/stories/ai-in-the-physical-world-helping-robotic-arms-solve-problems-using-tools/
+  image: penn-engineering-vlmgineer.jpg
+  project: VLMgineer
+  date: 2026-05-12

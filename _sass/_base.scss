@@ -1402,3 +1402,43 @@
    background-color: var(--global-theme-color);
    color: var(--global-text-color);
  }
+// Homepage media coverage
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 2rem;
+
+  @media (max-width: 767px) {
+    grid-template-columns: 1fr;
+  }
+
+  .press-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    color: var(--global-text-color);
+    font-size: 0.9rem;
+    line-height: 1.4;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+
+    img {
+      width: 33%;
+      max-width: 120px;
+      flex-shrink: 0;
+      border-radius: 4px;
+    }
+
+    small {
+      color: var(--global-text-color-light);
+    }
+  }
+}
