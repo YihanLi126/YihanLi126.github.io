@@ -6,7 +6,8 @@ subtitle: Explorer in Robotics World
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: profile_face.webp
+  hover_image: profile_whole.webp
   image_circular: false # crops the image to make it circular
 
 selected_papers: true # includes a list of papers marked as "selected={true}"

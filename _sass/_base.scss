@@ -216,6 +216,46 @@
  
  // Profile
  
+.profile-portrait {
+  position: relative;
+  width: 86%;
+  max-width: 250px;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  margin-inline: auto;
+
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .profile-graduation {
+    object-position: center bottom;
+    opacity: 0;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 250ms ease;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover .profile-graduation {
+      opacity: 1;
+    }
+  }
+
+  &:active .profile-graduation {
+    opacity: 1;
+  }
+}
+
+.profile .contact-icons {
+  text-align: center;
+}
+
  .profile {
    width: 100%;
  
