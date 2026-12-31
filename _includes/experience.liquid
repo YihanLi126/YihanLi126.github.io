@@ -3,7 +3,7 @@
   <ul class="list-unstyled">
     {% for item in site.data.experience %}
       <li>
-        <img src="{{ item.logo | prepend: '/assets/img/experience/' | relative_url }}" alt="" width="72" height="72" loading="lazy">
+        <img src="{{ item.logo | prepend: '/assets/img/experience/' | relative_url }}" alt="" width="136" height="104" loading="lazy">
         <div>
           <h3><a href="{{ item.url }}">{{ item.institution | escape }}</a></h3>
           {% for role in item.roles %}
