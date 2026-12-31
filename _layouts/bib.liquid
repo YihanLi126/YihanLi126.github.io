@@ -146,6 +146,9 @@
           {{- more_authors_hide -}}
         </span>
       {% endif %}
+      {% if entry.advisor %}
+        &middot; Advisor: {{ entry.advisor | escape }}
+      {% endif %}
       {% if entry.annotation %}
         <i
           class="fa-solid fa-circle-info ml-1"

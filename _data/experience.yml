@@ -1,0 +1,60 @@
+- institution: University of Texas at Austin
+  url: https://www.utexas.edu/
+  logo: ut.svg
+  roles:
+    - title: Ph.D. Student in Computer Science
+      dates: Aug 2026 – Present
+  group: RobIn Lab
+  group_url: https://robin-lab.cs.utexas.edu/
+  advisors:
+    - name: Prof. Roberto Martín-Martín
+      url: https://robertomartinmartin.com/
+
+- institution: University of Pennsylvania
+  url: https://www.upenn.edu/
+  logo: penn.svg
+  roles:
+    - title: Master’s in Robotics
+      dates: Aug 2024 – May 2026
+    - title: Graduate Researcher
+      dates: Sep 2024 – May 2026
+  group: Figueroa Robotics Lab at GRASP
+  group_url: https://figueroa.seas.upenn.edu/
+  advisors:
+    - name: Prof. Nadia Figueroa
+      url: https://nbfigueroa.github.io/
+
+- institution: ETH Zürich
+  url: https://ethz.ch/en.html
+  logo: eth.svg
+  roles:
+    - title: Robotics Student Fellow
+      dates: Jun 2025 – Aug 2025
+  group: Robotic Systems Lab
+  group_url: https://rsl.ethz.ch/
+  advisors:
+    - name: Prof. Marco Hutter
+      url: https://rsl.ethz.ch/the-lab/people/person-detail.MTIxOTEx.TGlzdC8yNDQxLC0xNDI1MTk1NzM1.html
+
+- institution: University of California, Berkeley
+  url: https://www.berkeley.edu/
+  logo: berkeley.svg
+  roles:
+    - title: Undergraduate Researcher
+      dates: Sep 2022 – Jun 2024
+    - title: Visiting Student in EECS
+      dates: Aug 2022 – Dec 2022
+  group: Hybrid Robotics Group
+  group_url: https://hybrid-robotics.berkeley.edu/
+  advisors:
+    - name: Prof. Koushil Sreenath
+      url: https://me.berkeley.edu/people/koushil-sreenath/
+
+- institution: Xi’an Jiaotong University
+  url: https://en.xjtu.edu.cn/
+  logo: xjtu.png
+  roles:
+    - title: B.Eng. in Automation Engineering
+      dates: Sep 2020 – Jul 2024
+  group: Qian Xuesen Honors College
+  group_url: https://bjb.xjtu.edu.cn/

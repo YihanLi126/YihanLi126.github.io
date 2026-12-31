@@ -1,0 +1,31 @@
+<section class="experience" aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
+  <ul class="list-unstyled">
+    {% for item in site.data.experience %}
+      <li>
+        <img src="{{ item.logo | prepend: '/assets/img/experience/' | relative_url }}" alt="" width="72" height="72" loading="lazy">
+        <div>
+          <h3><a href="{{ item.url }}">{{ item.institution | escape }}</a></h3>
+          {% for role in item.roles %}
+            <div class="experience-role">
+              <span>{{ role.title | escape }}</span>
+              <span class="experience-dates">{{ role.dates }}</span>
+            </div>
+          {% endfor %}
+          <div class="experience-affiliation">
+            <a href="{{ item.group_url }}">{{ item.group | escape }}</a>
+            {% if item.advisors %}
+              <div>
+                Advised by
+                {% for advisor in item.advisors %}
+                  <a href="{{ advisor.url }}">{{ advisor.name | escape }}</a>
+                  {% unless forloop.last %} and {% endunless %}
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
