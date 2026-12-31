@@ -146,8 +146,8 @@
           {{- more_authors_hide -}}
         </span>
       {% endif %}
-      {% if entry.advisor %}
-        &middot; Advisor: {{ entry.advisor | escape }}
+      {%- if entry.advisor -%}
+        , {% if entry.advisor_url %}<a href="{{ entry.advisor_url | escape }}">{{ entry.advisor | escape }}</a>{% else %}{{ entry.advisor | escape }}{% endif %} (advisor)
       {% endif %}
       {% if entry.annotation %}
         <i
