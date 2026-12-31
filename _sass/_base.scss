@@ -847,8 +847,8 @@
  
        .links {
          a.btn {
-           color: var(--global-text-color);
-           border: 2px solid var(--global-text-color);
+           color: var(--global-theme-color);
+           border: 2px solid currentColor;
            border-radius: 15px;
            padding-left: 0.5rem;
            padding-right: 0.5rem;
@@ -856,9 +856,9 @@
            padding-bottom: .25rem;
            margin-left: 0;
  
-           &:hover {
-             color: var(--global-theme-color);
-             border-color: var(--global-theme-color);
+           &:hover,
+           &:focus-visible {
+             text-decoration: underline;
            }
          }
          a.award.btn {
